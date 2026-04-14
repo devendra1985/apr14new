@@ -1,0 +1,16 @@
+{
+  "header": {
+    "country": "HU",
+    "currency": "KWR"
+  },
+  "paymentData": {
+    "txInf": [
+      {
+        "businessApplicationId": "PP",
+        "endToEndId": "E2E-001",
+        "purposeOfPayment": "SALA",
+        "instrId": "INSTR001"
+      }
+    ]
+  }
+}
